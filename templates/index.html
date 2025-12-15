@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+
+ <title>My Game</title>
+</head>
+<body>
+    <div class="gtranslate_wrapper"></div>
+<script>window.gtranslateSettings = {"default_language":"en","native_language_names":true,"detect_browser_language":true,"languages":["en","ar"],"wrapper_selector":".gtranslate_wrapper","horizontal_position":"left","vertical_position":"top"}</script>
+<script src="https://cdn.gtranslate.net/widgets/latest/lc.js" defer></script>
+    <h1>Welcome To My Game!</h1>
+    <form method="post">
+        <label for="player1">Player 1 Username:</label>
+        <input type="text" name="player1" required>
+        <br><br>
+        <label for="player2">Player 2 Username:</label>
+        <input type="text" name="player2" required>
+        <br><br>
+        <input type="submit" value="Start Game">
+    </form>
+</body>
+</html>
